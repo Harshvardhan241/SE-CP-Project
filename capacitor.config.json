@@ -1,0 +1,8 @@
+{
+  "appId": "com.urbanfix.app",
+  "appName": "UrbanFix",
+  "webDir": "dist",
+  "server": {
+    "cleartext": true
+  }
+}
